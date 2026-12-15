@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+benchmark/results/*
+!benchmark/results/.gitkeep
+*.db
+.env
