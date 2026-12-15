@@ -4,6 +4,16 @@ version = "0.1.0"
 description = "LLM mission planner with safety limits enforced in code, flown in PX4 SITL"
 requires-python = ">=3.10"
 readme = "README.md"
+dependencies = [
+    "pydantic>=2",
+    "fastapi",
+    "uvicorn",
+    "mavsdk",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
 
 [build-system]
 requires = ["setuptools>=68"]

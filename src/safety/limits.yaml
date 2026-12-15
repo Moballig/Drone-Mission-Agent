@@ -1,0 +1,9 @@
+# Safety limits read by validator.py / monitor.py. Values decided in M2 (plan.md §5.3).
+# min_altitude_m:
+# max_altitude_m:
+# max_distance_from_home_m:
+# max_path_length_m:
+# max_speed_mps:
+# battery_reserve_percent: 30
+# max_waypoints:
+# battery_capacity_minutes:  # path/speed estimate
